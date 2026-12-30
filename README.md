@@ -129,12 +129,6 @@ Python and MATLAB are implementation languages; the balance is calculated analyt
 - [How big must a solar and hydrogen island grid be?](https://github.com/errajat060/solar-hydrogen-microgrid-sizing)
 - [Can the waste heat of an electrolyzer warm homes?](https://github.com/errajat060/electrolyzer-waste-heat-district-energy)
 
-## How to cite
-
-R. Kumar, "How much electricity does iron from hydrogen need?," 2026. [Online]. Available: https://github.com/errajat060/hydrogen-dri-steel-balance
-
-Author: Rajat Kumar, ORCID [0009-0009-8115-8099](https://orcid.org/0009-0009-8115-8099). You can also use the **Cite this repository** button on the right of the GitHub page.
-
 ## Licence
 
 Original project code is available under the [MIT License](LICENSE), copyright 2026 Rajat Kumar. The thesis and other third-party materials remain subject to their own rights.
