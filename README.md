@@ -6,6 +6,7 @@
 
 [![Tests](https://github.com/errajat060/hydrogen-dri-steel-balance/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/hydrogen-dri-steel-balance/actions/workflows/tests.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
+[![Animated page](https://img.shields.io/badge/open-animated%20page-d9730d)](https://errajat060.github.io/hydrogen-dri-steel-balance/)
 [![Cite this work](https://img.shields.io/badge/cite-CITATION.cff-blue)](CITATION.cff)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--8115--8099-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-8115-8099)
 [![Portfolio](https://img.shields.io/badge/portfolio-12%20projects-1f5fa8)](https://github.com/errajat060/energy-modelling-projects)
@@ -20,6 +21,8 @@ An independent educational model of hydrogen reduction of hematite to iron. It c
 ## New to the topic? Start here
 
 Iron ore is iron bound to oxygen. Steelmakers usually remove the oxygen with carbon, which makes CO2. Hydrogen can do it too and leaves water. This model counts the materials and the electricity for one batch of ore.
+
+**[Open the animated page](https://errajat060.github.io/hydrogen-dri-steel-balance/)**: charts, sliders and a 3D view in the browser, no installation. `python reading_page.py` builds it from the model.
 
 **Guess first:** What needs more electricity: making the hydrogen or heating the process?
 
