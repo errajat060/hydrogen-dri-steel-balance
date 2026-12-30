@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Hydrogen direct reduction: a simplified balance"
+authors:
+  - family-names: Kumar
+    given-names: Rajat
+    orcid: "https://orcid.org/0009-0009-8115-8099"
+license: MIT
+repository-code: "https://github.com/errajat060/hydrogen-dri-steel-balance"

@@ -1,7 +1,15 @@
 # Hydrogen direct reduction: a simplified balance
 
+**Rajat Kumar**, M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg
+
+**Portfolio and contact:** [Energy modelling projects](https://github.com/errajat060/energy-modelling-projects) · [LinkedIn](https://www.linkedin.com/in/rajat-k-914028201/) · [ResearchGate](https://www.researchgate.net/profile/Rajat-Kumar-88) · [ORCID](https://orcid.org/0009-0009-8115-8099)
+
+[![Tests](https://github.com/errajat060/hydrogen-dri-steel-balance/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/hydrogen-dri-steel-balance/actions/workflows/tests.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
+[![Cite this work](https://img.shields.io/badge/cite-CITATION.cff-blue)](CITATION.cff)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0009--8115--8099-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-8115-8099)
 [![Portfolio](https://img.shields.io/badge/portfolio-12%20projects-1f5fa8)](https://github.com/errajat060/energy-modelling-projects)
+
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](dri_balance.py)
 [![MATLAB](https://img.shields.io/badge/MATLAB-e16737)](matlab)
 
@@ -9,7 +17,32 @@ An independent educational model of hydrogen reduction of hematite to iron. It c
 
 **Not validated against experiments or plant data.** Inputs and outputs are illustrative, not measurements, forecasts, commercial designs, or results from the thesis. This is not a stainless-steel model, a complete plant energy balance, or a demonstration of commercial feasibility.
 
-## Run
+## New to the topic? Start here
+
+Iron ore is iron bound to oxygen. Steelmakers usually remove the oxygen with carbon, which makes CO2. Hydrogen can do it too and leaves water. This model counts the materials and the electricity for one batch of ore.
+
+**Guess first:** What needs more electricity: making the hydrogen or heating the process?
+
+<details>
+<summary>Show the answer</summary>
+
+Making the hydrogen. In the default case it takes 2313 of 2980 kWh, about 78 %.
+
+</details>
+
+## Results
+
+| Share of the hydrogen that reacts | Iron, kg | Hydrogen fed, kg | Electricity, kWh per batch |
+|---:|---:|---:|---:|
+| 50 % | 598 | 64.8 | 3905 |
+| 70 % | 598 | 46.3 | 2980 |
+| 90 % | 598 | 36.0 | 2466 |
+
+One batch is 1000 kg of ore. Unused hydrogen is not recycled in this model, so using it better saves a lot of electricity.
+
+These numbers come from the example in this repository, not from a real plant.
+
+## Run it
 
 Requires Python 3.9 or newer; only the standard library is used.
 
@@ -57,7 +90,7 @@ The output `hydrogen_feed_lhv_kwh` uses an assumed H2 lower heating value (LHV) 
 
 These are illustrative choices, not values extracted from the source thesis. Fractions must be in [0, 1], except utilization and heater efficiency which must be in (0, 1]; masses and energy intensities must be finite and nonnegative. Inputs that overflow the finite numerical range are rejected. Zero conversion or zero feed is allowed. Electrolysis intensity is not checked for thermodynamic feasibility; users must select physically appropriate values. No scaling to an annual operation is implied.
 
-## Inspiration and thanks
+## Where the question comes from
 
 Thank you to **Cole Hardy Burton** and advisor Robert F. Speyer for the openly described research topic: [*Process Characterization of Hydrogen Direct Reduction of Stainless Steel Oxides*](https://hdl.handle.net/1853/80296), master's thesis, Georgia Institute of Technology, December 2025. The thesis concerns stainless-steel oxide mixtures and experimental characterization; this independent hematite-only model does not reproduce its experimental materials, data, figures, code, or findings. Its topic motivated this educational exercise, not endorsement or collaboration.
 
@@ -77,6 +110,19 @@ Thank you to the maintainers and developers of the tools used for this project:
 
 Python and MATLAB are implementation languages; the balance is calculated analytically, so **no numerical solver** was used. The attribution to Rajat Kumar identifies the confirmed copyright holder for original code; it does not imply the thesis author or software maintainers contributed to this project. The project does not redistribute these tools, and their respective licenses apply independently of this project's MIT license.
 
-## License
+## Limits
+
+- Pure hematite with inert gangue; no carbon, alloys or partly reduced oxides.
+- The process heat is one assumed number, not a calculated heat balance.
+- No hydrogen recycling, melting, compression or heat recovery.
+
+## The other small models in this series
+
+- [How does compressed hydrogen warm during vessel refueling?](https://github.com/errajat060/compressed-hydrogen-bunkering)
+- [Offshore wind to hydrogen: water-aware dispatch](https://github.com/errajat060/offshore-wind-hydrogen-water)
+- [Solar–hydrogen microgrid sizing](https://github.com/errajat060/solar-hydrogen-microgrid-sizing)
+- [Electrolyzer waste heat for district energy](https://github.com/errajat060/electrolyzer-waste-heat-district-energy)
+
+## Licence
 
 Original project code is available under the [MIT License](LICENSE), copyright 2026 Rajat Kumar. The thesis and other third-party materials remain subject to their own rights.
