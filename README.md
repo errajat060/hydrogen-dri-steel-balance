@@ -16,7 +16,7 @@
 
 An independent educational model of hydrogen reduction of hematite to iron. It calculates material flows for a batch and an illustrative electricity requirement for hydrogen production and electric heating. Compare hydrogen-utilization scenarios without installing third-party packages.
 
-**Not validated against experiments or plant data.** Inputs and outputs are illustrative, not measurements, forecasts, commercial designs, or results from the thesis. This is not a stainless-steel model, a complete plant energy balance, or a demonstration of commercial feasibility.
+**Not validated against experiments or plant data.** Inputs and outputs are illustrative, not measurements, forecasts, commercial designs, or results from the source. This is not a stainless-steel model, a complete plant energy balance, or a demonstration of commercial feasibility.
 
 ![Animated chart: products of 1000 kg of ore, and electricity per batch against the share of hydrogen that reacts](figures/animation.gif)
 
@@ -97,11 +97,11 @@ The output `hydrogen_feed_lhv_kwh` uses an assumed H2 lower heating value (LHV) 
 | Electric heater efficiency | 0.90 | Assumed delivered heat/electricity ratio |
 | Hydrogen LHV | 33.33 kWh/kg H2 | Assumed reference value, consistent when rounded with the cited 33.3 kWh/kg; not used to compute electricity |
 
-These are illustrative choices, not values extracted from the source thesis. Fractions must be in [0, 1], except utilization and heater efficiency which must be in (0, 1]; masses and energy intensities must be finite and nonnegative. Inputs that overflow the finite numerical range are rejected. Zero conversion or zero feed is allowed. Electrolysis intensity is not checked for thermodynamic feasibility; users must select physically appropriate values. No scaling to an annual operation is implied.
+These are illustrative choices, not values extracted from the source. Fractions must be in [0, 1], except utilization and heater efficiency which must be in (0, 1]; masses and energy intensities must be finite and nonnegative. Inputs that overflow the finite numerical range are rejected. Zero conversion or zero feed is allowed. Electrolysis intensity is not checked for thermodynamic feasibility; users must select physically appropriate values. No scaling to an annual operation is implied.
 
 ## Where the question comes from
 
-Thank you to **Cole Hardy Burton** and advisor Robert F. Speyer for the openly described research topic: [*Process Characterization of Hydrogen Direct Reduction of Stainless Steel Oxides*](https://hdl.handle.net/1853/80296), master's thesis, Georgia Institute of Technology, December 2025. The thesis concerns stainless-steel oxide mixtures and experimental characterization; this independent hematite-only model does not reproduce its experimental materials, data, figures, code, or findings. Its topic motivated this educational exercise, not endorsement or collaboration.
+Thank you to **Cole Hardy Burton** and advisor Robert F. Speyer for the openly described research topic: [*Process Characterization of Hydrogen Direct Reduction of Stainless Steel Oxides*](https://hdl.handle.net/1853/80296), Georgia Institute of Technology, December 2025. That work concerns stainless-steel oxide mixtures and experimental characterization; this independent hematite-only model does not reproduce its experimental materials, data, figures, code, or findings. Its topic motivated this educational exercise, not endorsement or collaboration.
 
 Project attribution: [Rajat Kumar, ORCID 0009-0009-8115-8099](https://orcid.org/0009-0009-8115-8099). See [REFERENCE_AUDIT.md](REFERENCE_AUDIT.md) for source and licensing boundaries.
 
@@ -117,7 +117,7 @@ Thank you to the maintainers and developers of the tools used for this project:
 | [curl](https://curl.se/) and [pypdf](https://pypdf.readthedocs.io/) | Retrieved and inspected the cited heating-value presentation | curl 8.21.0; pypdf 7.3.1 |
 | [macOS](https://www.apple.com/macos/) | Local execution environment | macOS 27.3 |
 
-Python and MATLAB are implementation languages; the balance is calculated analytically, so **no numerical solver** was used. The attribution to Rajat Kumar identifies the confirmed copyright holder for original code; it does not imply the thesis author or software maintainers contributed to this project. The project does not redistribute these tools, and their respective licenses apply independently of this project's MIT license.
+Python and MATLAB are implementation languages; the balance is calculated analytically, so **no numerical solver** was used. The attribution to Rajat Kumar identifies the confirmed copyright holder for original code; it does not imply the source author or software maintainers contributed to this project. The project does not redistribute these tools, and their respective licenses apply independently of this project's MIT license.
 
 ## Limits
 
@@ -134,4 +134,4 @@ Python and MATLAB are implementation languages; the balance is calculated analyt
 
 ## Licence
 
-Original project code is available under the [MIT License](LICENSE), copyright 2026 Rajat Kumar. The thesis and other third-party materials remain subject to their own rights.
+Original project code is available under the [MIT License](LICENSE), copyright 2026 Rajat Kumar. The source and other third-party materials remain subject to their own rights.
