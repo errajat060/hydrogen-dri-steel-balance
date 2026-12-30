@@ -1,5 +1,10 @@
 # Hydrogen direct reduction: a simplified balance
 
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
+[![Portfolio](https://img.shields.io/badge/portfolio-12%20projects-1f5fa8)](https://github.com/errajat060/energy-modelling-projects)
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](dri_balance.py)
+[![MATLAB](https://img.shields.io/badge/MATLAB-e16737)](matlab)
+
 An independent educational model of hydrogen reduction of hematite to iron. It calculates material flows for a batch and an illustrative electricity requirement for hydrogen production and electric heating. Compare hydrogen-utilization scenarios without installing third-party packages.
 
 **Not validated against experiments or plant data.** Inputs and outputs are illustrative, not measurements, forecasts, commercial designs, or results from the thesis. This is not a stainless-steel model, a complete plant energy balance, or a demonstration of commercial feasibility.
