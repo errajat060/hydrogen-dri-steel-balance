@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: software
-title: "Hydrogen direct reduction: a simplified balance"
+title: "How much electricity does iron from hydrogen need?"
 authors:
   - family-names: Kumar
     given-names: Rajat
