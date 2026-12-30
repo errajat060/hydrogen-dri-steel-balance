@@ -1,0 +1,45 @@
+\documentclass[conference,a4paper]{IEEEtran}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{newtxtext,newtxmath,microtype,amsmath,booktabs,graphicx,textcomp,xcolor,listings,xurl,adjustbox,cite,placeins}
+\usepackage[hidelinks]{hyperref}\hypersetup{pdftitle={How much electricity does iron from hydrogen need?},pdfauthor={Rajat Kumar}}\urlstyle{same}
+\lstset{basicstyle=\ttfamily\scriptsize,breaklines=true,columns=fullflexible,keepspaces=true,frame=single,rulecolor=\color{gray!50},commentstyle=\color{gray!80!black},upquote=true,showstringspaces=false}
+\emergencystretch=1.5em
+\title{How much electricity does iron from hydrogen need?}
+\author{\IEEEauthorblockN{Rajat Kumar}\IEEEauthorblockA{M.Sc. student in Power Engineering\\Brandenburg University of Technology Cottbus-Senftenberg, Germany\\\url{https://github.com/errajat060/hydrogen-dri-steel-balance}\\30 December 2026}}
+\begin{document}\maketitle
+\begin{abstract}Hydrogen can take the oxygen out of iron ore and leaves water instead of CO\textsubscript{2}. A mass and electricity balance for 1000 kg of ore gives 598 kg of iron and needs 32 kg of hydrogen for the reaction. If only 70 \% of the hydrogen fed to the reactor reacts and the rest is lost, the batch needs 2980 kWh, or 5.0 kWh per kilogram of iron. The share of hydrogen that reacts matters a lot: at 50 \% the batch needs 3905 kWh and at 90 \% 2466 kWh.\end{abstract}
+\begin{IEEEkeywords}hydrogen, direct reduction, iron, mass balance, electricity demand\end{IEEEkeywords}
+\begingroup\renewcommand\thefootnote{}\footnotetext{Independent short paper on a small educational model, not peer reviewed and not a publication of any university. The author of the thesis \cite{thesis} was not involved and has not reviewed it. AI tools helped with code and text.}\endgroup
+
+\section{Introduction}
+Most iron is made with carbon, which produces CO\textsubscript{2}. With hydrogen the product is water. Burton \cite{thesis} studies the hydrogen reduction of stainless steel oxides in experiments, and Vogl et al. \cite{vogl} assess hydrogen direct reduction for steelmaking. This paper only counts atoms and kilowatt-hours for pure hematite. It asks where the electricity goes. Only the topic comes from the thesis.
+\section{Method}
+The overall reaction is
+\begin{equation} \mathrm{Fe_2O_3 + 3\,H_2 \rightarrow 2\,Fe + 3\,H_2O}. \end{equation}
+One batch has 1000 kg of ore with 95 \% hematite; the rest is inert rock. A share of 90 \% of the hematite reacts. The hydrogen fed to the reactor is the hydrogen that reacts divided by the utilization $\eta_H$. The electricity is
+\begin{equation} E = 50\,\frac{\mathrm{kWh}}{\mathrm{kg}} \cdot \frac{m_{H,\mathrm{react}}}{\eta_H} + \frac{0.6\,\mathrm{kWh/kg}\cdot m_{\mathrm{ore}}}{0.9}. \end{equation}
+The second part is heat for the process, made with 90 \% efficiency. Hydrogen that does not react is lost. The atomic weights are 55.845 for iron, 15.999 for oxygen and 1.008 for hydrogen. All other values are assumptions.
+\section{Results and Discussion}
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{figure.png}\caption{Electricity per batch against the share of hydrogen that reacts, and electricity per kilogram of iron against the share of ore that reacts.}\end{figure}
+\begin{table}[t]\centering\caption{One batch of 1000 kg of ore}\footnotesize\begin{adjustbox}{max width=\columnwidth}\begin{tabular}{rrrr}\toprule $\eta_H$ & hydrogen fed, kg & electricity, kWh & kWh per kg of iron \\ \midrule 40 \% & 81.0 & 4714 & 7.88 \\ 50 \% & 64.8 & 3905 & 6.53 \\ 70 \% & 46.3 & 2980 & 4.98 \\ 90 \% & 36.0 & 2466 & 4.12 \\ 100 \% & 32.4 & 2286 & 3.82 \\ \bottomrule\end{tabular}\end{adjustbox}\end{table}
+The batch gives 598 kg of iron and 289 kg of water. 95 kg of hematite do not react. The reaction uses 54 kg of hydrogen per tonne of iron, which follows directly from the reaction equation.
+
+At 70 \% utilization the hydrogen takes 2313 of 2980 kWh, or 78 \% (Fig.~1). Table~I shows how strongly the result depends on the utilization. Going from 50 to 90 \% saves 1439 kWh per batch. This is why the unused hydrogen of a real plant should be recycled.
+
+The heat is needed for all ore, also for the part that does not react. A higher conversion therefore lowers the electricity per kilogram of iron.
+\section{Verification}
+Python and MATLAB calculate the balance separately and agree. The tests check that iron, oxygen, hydrogen and the total mass are conserved. No measured data were used.
+\section{Limitations}
+The heat demand is one assumed number and not a calculated heat balance. Carbon, alloys, partly reduced oxides, melting, compression, heat recovery and hydrogen recycling are missing. The product is iron with rock and unreacted ore, not steel.
+\section{Conclusion}
+The electricity for hydrogen dominates, and unused hydrogen is the largest loss in this balance. The next step is a recycling loop with a small purge and a real heat balance.
+\section*{Code and Data}
+All code and inputs are in the repository named above under the MIT licence. Software: Python and Matplotlib; MATLAB R2026b.
+\section*{Acknowledgment}
+Thank you to the author of the thesis for making it public. All rights to it stay with its owner.
+\begin{thebibliography}{9}
+\bibitem{thesis} C. H. Burton, ``Process Characterization of Hydrogen Direct Reduction of Stainless Steel Oxides,'' M.S. thesis, Georgia Institute of Technology, Atlanta, GA, USA, 2025, advisor R. F. Speyer. [Online]. Available: \url{https://hdl.handle.net/1853/80296}
+\bibitem{vogl} V. Vogl, M. \AA{}hman, and L. J. Nilsson, ``Assessment of hydrogen direct reduction for fossil-free steelmaking,'' \textit{Journal of Cleaner Production}, vol. 203, pp. 736--745, 2018, doi: \href{https://doi.org/10.1016/j.jclepro.2018.08.279}{\nolinkurl{10.1016/j.jclepro.2018.08.279}}.
+\end{thebibliography}
+\clearpage\onecolumn\appendices
+\section{Model in MATLAB}\lstinputlisting{../matlab/dri_balance.m}
+\end{document}
