@@ -17,6 +17,10 @@ An independent educational model of hydrogen reduction of hematite to iron. It c
 
 **Not validated against experiments or plant data.** Inputs and outputs are illustrative, not measurements, forecasts, commercial designs, or results from the thesis. This is not a stainless-steel model, a complete plant energy balance, or a demonstration of commercial feasibility.
 
+![Animated chart: products of 1000 kg of ore, and electricity per batch against the share of hydrogen that reacts](figures/animation.gif)
+
+*`python animate.py` draws this figure from the model. It needs Matplotlib.*
+
 ## New to the topic? Start here
 
 Iron ore is iron bound to oxygen. Steelmakers usually remove the oxygen with carbon, which makes CO2. Hydrogen can do it too and leaves water. This model counts the materials and the electricity for one batch of ore.

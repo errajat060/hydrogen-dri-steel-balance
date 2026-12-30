@@ -9,7 +9,9 @@ def study():
     per = lambda q: q.total_electricity_kwh/q.iron_kg
     lo, hi = run(50), run(90); con = [calculate(Inputs(conversion=c/100)) for c in cv]
     val = [[per(run(a, k)) for k in e] for a in u]
-    return dict(repo='hydrogen-dri-steel-balance', title='How much electricity does iron from hydrogen need?',
+    return dict(repo='hydrogen-dri-steel-balance', thanks='Thank you to the author. I took only the topic from this thesis. The model, the numbers and the text here are my own.',
+      refs=[('Cole Hardy Burton', 'Process Characterization of Hydrogen Direct Reduction of Stainless Steel Oxides', 'Master&#39;s thesis, Georgia Institute of Technology, 2025. Advisor: Robert F. Speyer', 'https://hdl.handle.net/1853/80296')],
+      title='How much electricity does iron from hydrogen need?',
       lead='Iron ore is iron bound to oxygen. Steelmakers usually remove the oxygen with carbon, which makes CO2. Hydrogen can also do it, and then you get water. I calculate one batch of 1000 kg of ore.',
       guess=('what needs more electricity: making the hydrogen or heating the process?', f'Making the hydrogen. In the default case it takes {r.electrolysis_electricity_kwh:.0f} of {r.total_electricity_kwh:.0f} kWh.'),
       chapters=[dict(h=f'1000 kg of ore give {r.iron_kg:.0f} kg of iron', t=f'The oxygen leaves as {r.water_product_kg:.0f} kg of water. Some ore does not react, and the gangue is rock that was in the ore from the start. Only {r.hydrogen_reacted_kg:.0f} kg of hydrogen react.', x='', y='kg per batch', yr=[0, 700], bar=1, dec=0, traces=[bars('Mass', ['Iron', 'Water', 'Unreacted ore', 'Gangue'], [r.iron_kg, r.water_product_kg, r.unreacted_hematite_kg, r.gangue_kg])]),
