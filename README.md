@@ -8,6 +8,8 @@
 
 **[Watch how it works in three steps](https://errajat060.github.io/energy-modelling-projects/#watch-hydrogen-dri-steel-balance)** · [Interactive hub with all projects and case studies](https://errajat060.github.io/energy-modelling-projects/hub/)
 
+**Read this study on one page:** [English](https://errajat060.github.io/hydrogen-dri-steel-balance/) · [Deutsch](https://errajat060.github.io/hydrogen-dri-steel-balance/de/) · [Italiano](https://errajat060.github.io/hydrogen-dri-steel-balance/it/). The page can also read itself aloud.
+
 **A real project on this topic:** [the SALCOS steel project in Salzgitter](https://errajat060.github.io/energy-modelling-projects/hub/#case-salcos). It belongs to other companies. My case study has the published facts, sources and one calculation.
 
 [![Tests](https://github.com/errajat060/hydrogen-dri-steel-balance/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/hydrogen-dri-steel-balance/actions/workflows/tests.yml)

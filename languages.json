@@ -1,0 +1,290 @@
+{
+ "# kWh of electricity per kg of iron": [
+  "# kWh Strom pro kg Eisen",
+  "# kWh di elettricità per kg di ferro"
+ ],
+ "# kWh per kg of hydrogen": [
+  "# kWh pro kg Wasserstoff",
+  "# kWh per kg di idrogeno"
+ ],
+ "# kWh per kg of ore, heater # % efficient": [
+  "# kWh pro kg Erz, Heizung mit # % Wirkungsgrad",
+  "# kWh per kg di minerale, riscaldatore con rendimento # %"
+ ],
+ "# kg of ore give # kg of iron": [
+  "# kg Erz ergeben # kg Eisen",
+  "# kg di minerale danno # kg di ferro"
+ ],
+ "# kg with # % hematite": [
+  "# kg mit # % Hämatit",
+  "# kg con # % di ematite"
+ ],
+ ", M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg. I built this small model to learn the topic. The inputs are made up and I have not checked it against measurements.": [
+  ", Masterstudium Power Engineering, BTU Cottbus-Senftenberg. Ich habe dieses kleine Modell gebaut, um das Thema zu lernen. Die Eingaben sind erfunden und ich habe es nicht mit Messungen verglichen.",
+  ", studi magistrali in Power Engineering, BTU Cottbus-Senftenberg. Ho costruito questo piccolo modello per imparare l'argomento. I dati sono inventati e non l'ho confrontato con misure."
+ ],
+ "All projects and case studies": [
+  "Alle Projekte und Fallstudien",
+  "Tutti i progetti e casi di studio"
+ ],
+ "All results in #D": [
+  "Alle Ergebnisse in #D",
+  "Tutti i risultati in #D"
+ ],
+ "Atomic weights": [
+  "Atommassen",
+  "Masse atomiche"
+ ],
+ "By": [
+  "Von",
+  "Di"
+ ],
+ "Change how much of the hydrogen reacts and how much electricity the electrolyzer needs. The heat demand stays the same.": [
+  "Ändern Sie, wie viel Wasserstoff reagiert und wie viel Strom der Elektrolyseur braucht. Der Wärmebedarf bleibt gleich.",
+  "Cambiate quanto idrogeno reagisce e quanta elettricità usa l'elettrolizzatore. Il fabbisogno di calore resta uguale."
+ ],
+ "Charts": [
+  "Kurven",
+  "Grafici"
+ ],
+ "Code and references": [
+  "Code und Quellen",
+  "Codice e fonti"
+ ],
+ "Cole Hardy Burton": [
+  "=",
+  "="
+ ],
+ "Electricity": [
+  "Strom",
+  "Elettricità"
+ ],
+ "Electrolyzer": [
+  "Elektrolyseur",
+  "Elettrolizzatore"
+ ],
+ "Fe #, O #, H #": [
+  "=",
+  "="
+ ],
+ "For the heat": [
+  "Für die Wärme",
+  "Per il calore"
+ ],
+ "For the hydrogen": [
+  "Für den Wasserstoff",
+  "Per l'idrogeno"
+ ],
+ "Gangue": [
+  "Gangart",
+  "Ganga"
+ ],
+ "Georgia Institute of Technology, #. Advisor: Robert F. Speyer": [
+  "Georgia Institute of Technology, #. Betreuung: Robert F. Speyer",
+  "Georgia Institute of Technology, #. Relatore: Robert F. Speyer"
+ ],
+ "Good to know": [
+  "Hinweise",
+  "Note"
+ ],
+ "Guess first: what needs more electricity: making the hydrogen or heating the process?": [
+  "Raten Sie zuerst: Was braucht mehr Strom: den Wasserstoff zu machen oder den Prozess zu heizen?",
+  "Provate a indovinare: che cosa richiede più elettricità: produrre l'idrogeno o scaldare il processo?"
+ ],
+ "How much electricity does iron from hydrogen need?": [
+  "Wie viel Strom braucht Eisen aus Wasserstoff?",
+  "Quanta elettricità serve per il ferro da idrogeno?"
+ ],
+ "Hydrogen that reacts": [
+  "Wasserstoff, der reagiert",
+  "Idrogeno che reagisce"
+ ],
+ "I made this on my own, outside my courses. Nobody has peer reviewed it and it is not a university publication, so please do not use it for design or investment decisions.": [
+  "Ich habe das selbstständig gemacht, außerhalb meiner Kurse. Es ist nicht von Fachleuten begutachtet und keine Veröffentlichung der Universität. Bitte nutzen Sie es nicht für Planung oder Investitionen.",
+  "L'ho fatto da solo, fuori dai miei corsi. Non ha avuto una revisione tra pari e non è una pubblicazione universitaria. Per favore non usatelo per progetti o investimenti."
+ ],
+ "If only half of the hydrogen reacts, a batch needs # kWh. At # % it needs # kWh. I do not recycle the leftover hydrogen here. A real plant would try to.": [
+  "Wenn nur die Hälfte des Wasserstoffs reagiert, braucht eine Charge # kWh. Bei # % sind es # kWh. Ich verwende den übrigen Wasserstoff hier nicht wieder. Eine echte Anlage würde das versuchen.",
+  "Se reagisce solo metà dell'idrogeno, un lotto richiede # kWh. Al # % ne richiede #. Qui non riciclo l'idrogeno avanzato. Un impianto reale ci proverebbe."
+ ],
+ "Input": [
+  "Eingabe",
+  "Dato"
+ ],
+ "Input values and where they come from": [
+  "Eingabewerte und ihre Quellen",
+  "Dati di ingresso e fonti"
+ ],
+ "Iron": [
+  "Eisen",
+  "Ferro"
+ ],
+ "Iron ore is iron bound to oxygen. Steelmakers usually remove the oxygen with carbon, which makes CO2. Hydrogen can also do it, and then you get water. I calculate one batch of # kg of ore.": [
+  "Eisenerz ist Eisen, das an Sauerstoff gebunden ist. Stahlwerke entfernen den Sauerstoff meist mit Kohlenstoff, dabei entsteht CO2. Wasserstoff kann das auch, dann entsteht Wasser. Ich berechne eine Charge von # kg Erz.",
+  "Il minerale di ferro è ferro legato all'ossigeno. Le acciaierie di solito tolgono l'ossigeno con il carbonio, e si forma CO2. Può farlo anche l'idrogeno, e allora si forma acqua. Calcolo un lotto di # kg di minerale."
+ ],
+ "LinkedIn": [
+  "=",
+  "="
+ ],
+ "Making the hydrogen. In the default case it takes # of # kWh.": [
+  "Den Wasserstoff zu machen. Im Grundfall sind es # von # kWh.",
+  "Produrre l'idrogeno. Nel caso base richiede # di # kWh."
+ ],
+ "Mass": [
+  "Masse",
+  "Massa"
+ ],
+ "ORCID": [
+  "=",
+  "="
+ ],
+ "Ore": [
+  "Erz",
+  "Minerale"
+ ],
+ "Ore that reacts": [
+  "Erz, das reagiert",
+  "Minerale che reagisce"
+ ],
+ "Parts of this page": [
+  "Teile dieser Seite",
+  "Parti di questa pagina"
+ ],
+ "Play again": [
+  "Noch einmal",
+  "Ripeti"
+ ],
+ "Prices": [
+  "Preise",
+  "Prezzi"
+ ],
+ "Process Characterization of Hydrogen Direct Reduction of Stainless Steel Oxides": [
+  "=",
+  "="
+ ],
+ "Process heat": [
+  "Prozesswärme",
+  "Calore di processo"
+ ],
+ "Programs": [
+  "Programme",
+  "Programmi"
+ ],
+ "Rajat Kumar": [
+  "=",
+  "="
+ ],
+ "ResearchGate": [
+  "=",
+  "="
+ ],
+ "Share of the hydrogen that reacts, %": [
+  "Anteil des Wasserstoffs, der reagiert, %",
+  "Quota di idrogeno che reagisce, %"
+ ],
+ "Share of the ore that reacts, %": [
+  "Anteil des Erzes, der reagiert, %",
+  "Quota di minerale che reagisce, %"
+ ],
+ "Source": [
+  "Quelle",
+  "Fonte"
+ ],
+ "Sources": [
+  "Quellen",
+  "Fonti"
+ ],
+ "Text, figures and code: MIT licence.": [
+  "Text, Bilder und Code: MIT-Lizenz.",
+  "Testo, figure e codice: licenza MIT."
+ ],
+ "Thank you to the author. I took only the topic from this work. The model, the numbers and the text here are my own.": [
+  "Danke an die Autorin oder den Autor. Ich habe aus dieser Arbeit nur das Thema übernommen. Modell, Zahlen und Text hier sind von mir.",
+  "Grazie all'autore o all'autrice. Da questo lavoro ho preso solo il tema. Il modello, i numeri e il testo qui sono miei."
+ ],
+ "The ore is pure hematite with inert rock. Carbon, alloys, melting, compression, heat recovery and hydrogen recycling are missing. The process heat is one assumed number, not a calculated heat balance.": [
+  "Das Erz ist reiner Hämatit mit inertem Gestein. Kohlenstoff, Legierungen, Schmelzen, Verdichtung, Wärmerückgewinnung und Rückführung des Wasserstoffs fehlen. Die Prozesswärme ist eine angenommene Zahl, keine berechnete Wärmebilanz.",
+  "Il minerale è ematite pura con roccia inerte. Mancano carbonio, leghe, fusione, compressione, recupero di calore e riciclo dell'idrogeno. Il calore di processo è un numero ipotizzato, non un bilancio termico calcolato."
+ ],
+ "The oxygen leaves as # kg of water. Some ore does not react, and the gangue is rock that was in the ore from the start. Only # kg of hydrogen react.": [
+  "Der Sauerstoff geht als # kg Wasser ab. Ein Teil des Erzes reagiert nicht, und die Gangart ist Gestein, das von Anfang an im Erz war. Nur # kg Wasserstoff reagieren.",
+  "L'ossigeno esce come # kg di acqua. Una parte del minerale non reagisce, e la ganga è roccia presente nel minerale dall'inizio. Reagiscono solo # kg di idrogeno."
+ ],
+ "This surface shows all slider settings at once. You can drag it around. The orange point is your current setting.": [
+  "Diese Fläche zeigt alle Einstellungen der Regler auf einmal. Zum Drehen ziehen. Der orange Punkt ist Ihre aktuelle Einstellung.",
+  "Questa superficie mostra tutte le posizioni dei cursori insieme. Potete ruotarla trascinandola. Il punto arancione è la vostra scelta attuale."
+ ],
+ "Total": [
+  "Gesamt",
+  "Totale"
+ ],
+ "Try it": [
+  "Testen",
+  "Provate"
+ ],
+ "Try it yourself": [
+  "Probieren Sie es aus",
+  "Provate voi"
+ ],
+ "Turn once": [
+  "Einmal drehen",
+  "Ruota una volta"
+ ],
+ "Unreacted ore": [
+  "Erz ohne Reaktion",
+  "Minerale non reagito"
+ ],
+ "Unreacted ore wastes heat": [
+  "Erz ohne Reaktion verschwendet Wärme",
+  "Il minerale che non reagisce spreca calore"
+ ],
+ "Unused hydrogen is expensive": [
+  "Ungenutzter Wasserstoff ist teuer",
+  "L'idrogeno non usato costa caro"
+ ],
+ "Value": [
+  "Wert",
+  "Valore"
+ ],
+ "Water": [
+  "Wasser",
+  "Acqua"
+ ],
+ "What the model leaves out": [
+  "Was im Modell fehlt",
+  "Che cosa manca nel modello"
+ ],
+ "Whose work inspired this": [
+  "Welche Arbeit mich angeregt hat",
+  "Il lavoro che mi ha ispirato"
+ ],
+ "You have to heat all the ore, even the part that does not react. So if more of it reacts, each kilogram of iron needs less electricity.": [
+  "Das ganze Erz muss erhitzt werden, auch der Teil, der nicht reagiert. Wenn mehr reagiert, braucht jedes Kilogramm Eisen also weniger Strom.",
+  "Bisogna scaldare tutto il minerale, anche la parte che non reagisce. Quindi, se ne reagisce di più, ogni chilogrammo di ferro richiede meno elettricità."
+ ],
+ "kWh per batch": [
+  "kWh pro Charge",
+  "kWh per lotto"
+ ],
+ "kWh per kg of iron": [
+  "kWh pro kg Eisen",
+  "kWh per kg di ferro"
+ ],
+ "kWh/kg H2": [
+  "=",
+  "="
+ ],
+ "kg per batch": [
+  "kg pro Charge",
+  "kg per lotto"
+ ],
+ "own assumption": [
+  "eigene Annahme",
+  "ipotesi propria"
+ ],
+ "rounded standard values": [
+  "gerundete Standardwerte",
+  "valori standard arrotondati"
+ ]
+}
