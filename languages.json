@@ -1,19 +1,23 @@
 {
  "# kWh of electricity per kg of iron": [
   "# kWh Strom pro kg Eisen",
-  "# kWh di elettricità per kg di ferro"
+  "# kWh di elettricità per kg di ferro",
+  "ਇੱਕ ਕਿਲੋ ਲੋਹੇ ਲਈ # ਯੂਨਿਟ ਬਿਜਲੀ"
  ],
  "# kWh per kg of hydrogen": [
   "# kWh pro kg Wasserstoff",
-  "# kWh per kg di idrogeno"
+  "# kWh per kg di idrogeno",
+  "ਇੱਕ ਕਿਲੋ ਹਾਈਡ੍ਰੋਜਨ ਲਈ # ਯੂਨਿਟ ਬਿਜਲੀ"
  ],
  "# kWh per kg of ore, heater # % efficient": [
   "# kWh pro kg Erz, Heizung mit # % Wirkungsgrad",
-  "# kWh per kg di minerale, riscaldatore con rendimento # %"
+  "# kWh per kg di minerale, riscaldatore con rendimento # %",
+  "ਇੱਕ ਕਿਲੋ ਲਈ # ਯੂਨਿਟ"
  ],
  "# kg of ore give # kg of iron": [
   "# kg Erz ergeben # kg Eisen",
-  "# kg di minerale danno # kg di ferro"
+  "# kg di minerale danno # kg di ferro",
+  "# ਕਿਲੋ ਕੱਚੇ ਲੋਹੇ ਤੋਂ # ਕਿਲੋ ਲੋਹਾ"
  ],
  "# kg with # % hematite": [
   "# kg mit # % Hämatit",
@@ -21,15 +25,18 @@
  ],
  ", M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg. I built this small model to learn the topic. The inputs are made up and I have not checked it against measurements.": [
   ", Masterstudium Power Engineering, BTU Cottbus-Senftenberg. Ich habe dieses kleine Modell gebaut, um das Thema zu lernen. Die Eingaben sind erfunden und ich habe es nicht mit Messungen verglichen.",
-  ", studi magistrali in Power Engineering, BTU Cottbus-Senftenberg. Ho costruito questo piccolo modello per imparare l'argomento. I dati sono inventati e non l'ho confrontato con misure."
+  ", studi magistrali in Power Engineering, BTU Cottbus-Senftenberg. Ho costruito questo piccolo modello per imparare l'argomento. I dati sono inventati e non l'ho confrontato con misure.",
+  ", ਪਾਵਰ ਇੰਜੀਨੀਅਰਿੰਗ ’ਚ ਮਾਸਟਰ ਦੀ ਪੜ੍ਹਾਈ, BTU Cottbus-Senftenberg। ਇਹ ਛੋਟਾ ਨਮੂਨਾ ਸਿੱਖਣ ਲਈ ਬਣਾਇਆ ਆ। ਇਸ ਦੇ ਅੰਕੜੇ ਮੰਨੇ ਹੋਏ ਨੇ, ਤੇ ਅਸਲੀ ਮਸ਼ੀਨ ਨਾਲ ਮਿਲਾਏ ਨਹੀਂ ਗਏ।"
  ],
  "All projects and case studies": [
   "Alle Projekte und Fallstudien",
-  "Tutti i progetti e casi di studio"
+  "Tutti i progetti e casi di studio",
+  "ਸਾਰੇ ਪ੍ਰੋਜੈਕਟ ਪੰਜਾਬੀ ’ਚ"
  ],
  "All results in #D": [
   "Alle Ergebnisse in #D",
-  "Tutti i risultati in #D"
+  "Tutti i risultati in #D",
+  "ਸਾਰੇ ਨਤੀਜੇ #D ਤਸਵੀਰ ’ਚ"
  ],
  "Atomic weights": [
   "Atommassen",
@@ -37,75 +44,93 @@
  ],
  "By": [
   "Von",
-  "Di"
+  "Di",
+  "ਲੇਖਕ:"
  ],
  "Change how much of the hydrogen reacts and how much electricity the electrolyzer needs. The heat demand stays the same.": [
   "Ändern Sie, wie viel Wasserstoff reagiert und wie viel Strom der Elektrolyseur braucht. Der Wärmebedarf bleibt gleich.",
-  "Cambiate quanto idrogeno reagisce e quanta elettricità usa l'elettrolizzatore. Il fabbisogno di calore resta uguale."
+  "Cambiate quanto idrogeno reagisce e quanta elettricità usa l'elettrolizzatore. Il fabbisogno di calore resta uguale.",
+  "ਕਿੰਨੀ ਹਾਈਡ੍ਰੋਜਨ ਕੰਮ ਆਵੇ ਤੇ ਹਾਈਡ੍ਰੋਜਨ ਮਸ਼ੀਨ ਕਿੰਨੀ ਬਿਜਲੀ ਲਵੇ, ਬਦਲ ਕੇ ਦੇਖੋ। ਗਰਮੀ ਦੀ ਲੋੜ ਓਨੀ ਹੀ ਰਹਿੰਦੀ ਆ।"
  ],
  "Charts": [
   "Kurven",
-  "Grafici"
+  "Grafici",
+  "ਤਸਵੀਰਾਂ"
  ],
  "Code and references": [
   "Code und Quellen",
-  "Codice e fonti"
+  "Codice e fonti",
+  "ਕੋਡ ਤੇ ਸਰੋਤ"
  ],
  "Cole Hardy Burton": [
+  "=",
   "=",
   "="
  ],
  "Electricity": [
   "Strom",
-  "Elettricità"
+  "Elettricità",
+  "ਬਿਜਲੀ"
  ],
  "Electrolyzer": [
   "Elektrolyseur",
-  "Elettrolizzatore"
+  "Elettrolizzatore",
+  "ਹਾਈਡ੍ਰੋਜਨ ਮਸ਼ੀਨ"
  ],
  "Fe #, O #, H #": [
+  "=",
   "=",
   "="
  ],
  "For the heat": [
   "Für die Wärme",
-  "Per il calore"
+  "Per il calore",
+  "ਗਰਮੀ ਲਈ"
  ],
  "For the hydrogen": [
   "Für den Wasserstoff",
-  "Per l'idrogeno"
+  "Per l'idrogeno",
+  "ਹਾਈਡ੍ਰੋਜਨ ਲਈ"
  ],
  "Gangue": [
   "Gangart",
-  "Ganga"
+  "Ganga",
+  "ਪੱਥਰ"
  ],
  "Georgia Institute of Technology, #. Advisor: Robert F. Speyer": [
   "Georgia Institute of Technology, #. Betreuung: Robert F. Speyer",
-  "Georgia Institute of Technology, #. Relatore: Robert F. Speyer"
+  "Georgia Institute of Technology, #. Relatore: Robert F. Speyer",
+  "Georgia Institute of Technology, #। ਗਾਈਡ: Robert F. Speyer"
  ],
  "Good to know": [
   "Hinweise",
-  "Note"
+  "Note",
+  "ਯਾਦ ਰੱਖੋ"
  ],
  "Guess first: what needs more electricity: making the hydrogen or heating the process?": [
   "Raten Sie zuerst: Was braucht mehr Strom: den Wasserstoff zu machen oder den Prozess zu heizen?",
-  "Provate a indovinare: che cosa richiede più elettricità: produrre l'idrogeno o scaldare il processo?"
+  "Provate a indovinare: che cosa richiede più elettricità: produrre l'idrogeno o scaldare il processo?",
+  "ਪਹਿਲਾਂ ਸੋਚੋ: ਵੱਧ ਬਿਜਲੀ ਕਿਸ ਲਈ ਲੱਗਦੀ ਆ: ਹਾਈਡ੍ਰੋਜਨ ਬਣਾਉਣ ਲਈ ਜਾਂ ਗਰਮ ਕਰਨ ਲਈ?"
  ],
  "How much electricity does iron from hydrogen need?": [
   "Wie viel Strom braucht Eisen aus Wasserstoff?",
-  "Quanta elettricità serve per il ferro da idrogeno?"
+  "Quanta elettricità serve per il ferro da idrogeno?",
+  "ਹਾਈਡ੍ਰੋਜਨ ਨਾਲ ਲੋਹਾ ਬਣਾਉਣ ਲਈ ਕਿੰਨੀ ਬਿਜਲੀ ਚਾਹੀਦੀ ਆ?"
  ],
  "Hydrogen that reacts": [
   "Wasserstoff, der reagiert",
-  "Idrogeno che reagisce"
+  "Idrogeno che reagisce",
+  "ਕੰਮ ਆਈ ਹਾਈਡ੍ਰੋਜਨ"
  ],
  "I made this on my own, outside my courses. Nobody has peer reviewed it and it is not a university publication, so please do not use it for design or investment decisions.": [
   "Ich habe das selbstständig gemacht, außerhalb meiner Kurse. Es ist nicht von Fachleuten begutachtet und keine Veröffentlichung der Universität. Bitte nutzen Sie es nicht für Planung oder Investitionen.",
-  "L'ho fatto da solo, fuori dai miei corsi. Non ha avuto una revisione tra pari e non è una pubblicazione universitaria. Per favore non usatelo per progetti o investimenti."
+  "L'ho fatto da solo, fuori dai miei corsi. Non ha avuto una revisione tra pari e non è una pubblicazione universitaria. Per favore non usatelo per progetti o investimenti.",
+  "ਇਹ ਕੰਮ ਪੜ੍ਹਾਈ ਤੋਂ ਵੱਖ, ਆਪਣੇ ਆਪ ਕੀਤਾ ਆ। ਕਿਸੇ ਮਾਹਿਰ ਨੇ ਇਸ ਦੀ ਪਰਖ ਨਹੀਂ ਕੀਤੀ ਤੇ ਇਹ ਯੂਨੀਵਰਸਿਟੀ ਦਾ ਪ੍ਰਕਾਸ਼ਨ ਨਹੀਂ। ਇਸ ਲਈ ਇਸ ਦੇ ਸਹਾਰੇ ਕੋਈ ਕਾਰਖ਼ਾਨਾ ਨਾ ਬਣਾਓ ਤੇ ਪੈਸਾ ਨਾ ਲਾਓ।"
  ],
  "If only half of the hydrogen reacts, a batch needs # kWh. At # % it needs # kWh. I do not recycle the leftover hydrogen here. A real plant would try to.": [
   "Wenn nur die Hälfte des Wasserstoffs reagiert, braucht eine Charge # kWh. Bei # % sind es # kWh. Ich verwende den übrigen Wasserstoff hier nicht wieder. Eine echte Anlage würde das versuchen.",
-  "Se reagisce solo metà dell'idrogeno, un lotto richiede # kWh. Al # % ne richiede #. Qui non riciclo l'idrogeno avanzato. Un impianto reale ci proverebbe."
+  "Se reagisce solo metà dell'idrogeno, un lotto richiede # kWh. Al # % ne richiede #. Qui non riciclo l'idrogeno avanzato. Un impianto reale ci proverebbe.",
+  "ਜੇ ਅੱਧੀ ਹਾਈਡ੍ਰੋਜਨ ਹੀ ਕੰਮ ਆਵੇ, ਤਾਂ # ਯੂਨਿਟ ਬਿਜਲੀ ਲੱਗਦੀ ਆ। ਜੇ # % ਕੰਮ ਆਵੇ, ਤਾਂ # ਯੂਨਿਟ। ਬਚੀ ਹਾਈਡ੍ਰੋਜਨ ਇੱਥੇ ਦੁਬਾਰਾ ਨਹੀਂ ਵਰਤੀ ਗਈ। ਅਸਲੀ ਕਾਰਖ਼ਾਨਾ ਉਸ ਨੂੰ ਵਰਤਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੇਗਾ।"
  ],
  "Input": [
   "Eingabe",
@@ -117,49 +142,61 @@
  ],
  "Iron": [
   "Eisen",
-  "Ferro"
+  "Ferro",
+  "ਲੋਹਾ"
  ],
  "Iron ore is iron bound to oxygen. Steelmakers usually remove the oxygen with carbon, which makes CO2. Hydrogen can also do it, and then you get water. I calculate one batch of # kg of ore.": [
   "Eisenerz ist Eisen, das an Sauerstoff gebunden ist. Stahlwerke entfernen den Sauerstoff meist mit Kohlenstoff, dabei entsteht CO2. Wasserstoff kann das auch, dann entsteht Wasser. Ich berechne eine Charge von # kg Erz.",
-  "Il minerale di ferro è ferro legato all'ossigeno. Le acciaierie di solito tolgono l'ossigeno con il carbonio, e si forma CO2. Può farlo anche l'idrogeno, e allora si forma acqua. Calcolo un lotto di # kg di minerale."
+  "Il minerale di ferro è ferro legato all'ossigeno. Le acciaierie di solito tolgono l'ossigeno con il carbonio, e si forma CO2. Può farlo anche l'idrogeno, e allora si forma acqua. Calcolo un lotto di # kg di minerale.",
+  "ਕੱਚੇ ਲੋਹੇ ’ਚ ਲੋਹਾ ਆਕਸੀਜਨ ਨਾਲ ਜੁੜਿਆ ਹੁੰਦਾ ਆ। ਕਾਰਖ਼ਾਨੇ ਆਮ ਤੌਰ ’ਤੇ ਕੋਲੇ ਨਾਲ ਆਕਸੀਜਨ ਕੱਢਦੇ ਨੇ, ਜਿਸ ਨਾਲ CO2 ਗੈਸ ਬਣਦੀ ਆ। ਹਾਈਡ੍ਰੋਜਨ ਨਾਲ ਵੀ ਇਹ ਹੋ ਸਕਦਾ ਆ, ਤੇ ਫਿਰ ਸਿਰਫ਼ ਪਾਣੀ ਬਣਦਾ ਆ। ਇੱਥੇ # ਕਿਲੋ ਕੱਚੇ ਲੋਹੇ ਦਾ ਹਿਸਾਬ ਆ।"
  ],
  "LinkedIn": [
+  "=",
   "=",
   "="
  ],
  "Making the hydrogen. In the default case it takes # of # kWh.": [
   "Den Wasserstoff zu machen. Im Grundfall sind es # von # kWh.",
-  "Produrre l'idrogeno. Nel caso base richiede # di # kWh."
+  "Produrre l'idrogeno. Nel caso base richiede # di # kWh.",
+  "ਹਾਈਡ੍ਰੋਜਨ ਬਣਾਉਣ ਲਈ। ਇਸ ’ਚ # ਯੂਨਿਟ ਲੱਗਦੇ ਨੇ, ਕੁੱਲ # ਯੂਨਿਟ ’ਚੋਂ।"
  ],
  "Mass": [
   "Masse",
-  "Massa"
+  "Massa",
+  "ਭਾਰ"
  ],
  "ORCID": [
+  "=",
   "=",
   "="
  ],
  "Ore": [
   "Erz",
-  "Minerale"
+  "Minerale",
+  "ਕੱਚਾ ਲੋਹਾ"
  ],
  "Ore that reacts": [
   "Erz, das reagiert",
-  "Minerale che reagisce"
+  "Minerale che reagisce",
+  "ਬਦਲਿਆ ਕੱਚਾ ਲੋਹਾ"
  ],
  "Parts of this page": [
   "Teile dieser Seite",
-  "Parti di questa pagina"
+  "Parti di questa pagina",
+  "ਇਸ ਸਫ਼ੇ ਦੇ ਹਿੱਸੇ"
  ],
  "Play again": [
   "Noch einmal",
-  "Ripeti"
+  "Ripeti",
+  "ਫਿਰ ਚਲਾਓ"
  ],
  "Prices": [
   "Preise",
-  "Prezzi"
+  "Prezzi",
+  "ਭਾਅ"
  ],
  "Process Characterization of Hydrogen Direct Reduction of Stainless Steel Oxides": [
+  "=",
   "=",
   "="
  ],
@@ -169,23 +206,28 @@
  ],
  "Programs": [
   "Programme",
-  "Programmi"
+  "Programmi",
+  "ਪ੍ਰੋਗਰਾਮ"
  ],
  "Rajat Kumar": [
   "=",
-  "="
+  "=",
+  "ਰਜੱਤ ਕੁਮਾਰ"
  ],
  "ResearchGate": [
+  "=",
   "=",
   "="
  ],
  "Share of the hydrogen that reacts, %": [
   "Anteil des Wasserstoffs, der reagiert, %",
-  "Quota di idrogeno che reagisce, %"
+  "Quota di idrogeno che reagisce, %",
+  "ਕੰਮ ਆਈ ਹਾਈਡ੍ਰੋਜਨ, %"
  ],
  "Share of the ore that reacts, %": [
   "Anteil des Erzes, der reagiert, %",
-  "Quota di minerale che reagisce, %"
+  "Quota di minerale che reagisce, %",
+  "ਬਦਲਿਆ ਕੱਚਾ ਲੋਹਾ, %"
  ],
  "Source": [
   "Quelle",
@@ -193,55 +235,68 @@
  ],
  "Sources": [
   "Quellen",
-  "Fonti"
+  "Fonti",
+  "ਸਰੋਤ"
  ],
  "Text, figures and code: MIT licence.": [
   "Text, Bilder und Code: MIT-Lizenz.",
-  "Testo, figure e codice: licenza MIT."
+  "Testo, figure e codice: licenza MIT.",
+  "ਲਿਖਤ, ਤਸਵੀਰਾਂ ਤੇ ਕੋਡ: MIT ਲਾਇਸੈਂਸ।"
  ],
  "Thank you to the author. I took only the topic from this work. The model, the numbers and the text here are my own.": [
   "Danke an die Autorin oder den Autor. Ich habe aus dieser Arbeit nur das Thema übernommen. Modell, Zahlen und Text hier sind von mir.",
-  "Grazie all'autore o all'autrice. Da questo lavoro ho preso solo il tema. Il modello, i numeri e il testo qui sono miei."
+  "Grazie all'autore o all'autrice. Da questo lavoro ho preso solo il tema. Il modello, i numeri e il testo qui sono miei.",
+  "ਲੇਖਕ ਦਾ ਧੰਨਵਾਦ। ਇਸ ਕੰਮ ਤੋਂ ਸਿਰਫ਼ ਵਿਸ਼ਾ ਲਿਆ ਆ। ਹਿਸਾਬ, ਅੰਕੜੇ ਤੇ ਲਿਖਤ ਮੇਰੇ ਆਪਣੇ ਨੇ।"
  ],
  "The ore is pure hematite with inert rock. Carbon, alloys, melting, compression, heat recovery and hydrogen recycling are missing. The process heat is one assumed number, not a calculated heat balance.": [
   "Das Erz ist reiner Hämatit mit inertem Gestein. Kohlenstoff, Legierungen, Schmelzen, Verdichtung, Wärmerückgewinnung und Rückführung des Wasserstoffs fehlen. Die Prozesswärme ist eine angenommene Zahl, keine berechnete Wärmebilanz.",
-  "Il minerale è ematite pura con roccia inerte. Mancano carbonio, leghe, fusione, compressione, recupero di calore e riciclo dell'idrogeno. Il calore di processo è un numero ipotizzato, non un bilancio termico calcolato."
+  "Il minerale è ematite pura con roccia inerte. Mancano carbonio, leghe, fusione, compressione, recupero di calore e riciclo dell'idrogeno. Il calore di processo è un numero ipotizzato, non un bilancio termico calcolato.",
+  "ਕੱਚਾ ਲੋਹਾ ਸ਼ੁੱਧ ਮੰਨਿਆ ਆ, ਨਾਲ ਸਿਰਫ਼ ਪੱਥਰ। ਕਾਰਬਨ, ਹੋਰ ਧਾਤਾਂ, ਪਿਘਲਾਉਣਾ, ਗੈਸ ਦਾ ਦਬਾਅ ਵਧਾਉਣਾ, ਤੇ ਗਰਮੀ ਜਾਂ ਹਾਈਡ੍ਰੋਜਨ ਦੁਬਾਰਾ ਵਰਤਣਾ ਇਸ ’ਚ ਨਹੀਂ। ਗਰਮੀ ਦਾ ਅੰਕੜਾ ਮੰਨਿਆ ਹੋਇਆ ਆ, ਹਿਸਾਬ ਨਾਲ ਕੱਢਿਆ ਨਹੀਂ।"
  ],
  "The oxygen leaves as # kg of water. Some ore does not react, and the gangue is rock that was in the ore from the start. Only # kg of hydrogen react.": [
   "Der Sauerstoff geht als # kg Wasser ab. Ein Teil des Erzes reagiert nicht, und die Gangart ist Gestein, das von Anfang an im Erz war. Nur # kg Wasserstoff reagieren.",
-  "L'ossigeno esce come # kg di acqua. Una parte del minerale non reagisce, e la ganga è roccia presente nel minerale dall'inizio. Reagiscono solo # kg di idrogeno."
+  "L'ossigeno esce come # kg di acqua. Una parte del minerale non reagisce, e la ganga è roccia presente nel minerale dall'inizio. Reagiscono solo # kg di idrogeno.",
+  "ਆਕਸੀਜਨ # ਕਿਲੋ ਪਾਣੀ ਬਣ ਕੇ ਨਿਕਲ ਜਾਂਦੀ ਆ। ਕੁਝ ਕੱਚਾ ਲੋਹਾ ਬਦਲਦਾ ਨਹੀਂ, ਤੇ ਕੁਝ ਪੱਥਰ ਸ਼ੁਰੂ ਤੋਂ ਹੀ ਉਸ ’ਚ ਹੁੰਦਾ ਆ। ਸਿਰਫ਼ # ਕਿਲੋ ਹਾਈਡ੍ਰੋਜਨ ਕੰਮ ਆਉਂਦੀ ਆ।"
  ],
  "This surface shows all slider settings at once. You can drag it around. The orange point is your current setting.": [
   "Diese Fläche zeigt alle Einstellungen der Regler auf einmal. Zum Drehen ziehen. Der orange Punkt ist Ihre aktuelle Einstellung.",
-  "Questa superficie mostra tutte le posizioni dei cursori insieme. Potete ruotarla trascinandola. Il punto arancione è la vostra scelta attuale."
+  "Questa superficie mostra tutte le posizioni dei cursori insieme. Potete ruotarla trascinandola. Il punto arancione è la vostra scelta attuale.",
+  "ਇਹ ਤਸਵੀਰ ਦੋਵਾਂ ਬਟਨਾਂ ਦੇ ਸਾਰੇ ਨਤੀਜੇ ਦਿਖਾਉਂਦੀ ਆ। ਇਸ ਨੂੰ ਉਂਗਲ ਨਾਲ ਘੁਮਾ ਸਕਦੇ ਹੋ। ਸੰਤਰੀ ਬਿੰਦੂ ਤੁਹਾਡੀ ਚੋਣ ਆ।"
  ],
  "Total": [
   "Gesamt",
-  "Totale"
+  "Totale",
+  "ਕੁੱਲ"
  ],
  "Try it": [
   "Testen",
-  "Provate"
+  "Provate",
+  "ਅਜ਼ਮਾਓ"
  ],
  "Try it yourself": [
   "Probieren Sie es aus",
-  "Provate voi"
+  "Provate voi",
+  "ਆਪ ਅਜ਼ਮਾਓ"
  ],
  "Turn once": [
   "Einmal drehen",
-  "Ruota una volta"
+  "Ruota una volta",
+  "ਇੱਕ ਵਾਰ ਘੁਮਾਓ"
  ],
  "Unreacted ore": [
   "Erz ohne Reaktion",
-  "Minerale non reagito"
+  "Minerale non reagito",
+  "ਨਾ ਬਦਲਿਆ ਕੱਚਾ ਲੋਹਾ"
  ],
  "Unreacted ore wastes heat": [
   "Erz ohne Reaktion verschwendet Wärme",
-  "Il minerale che non reagisce spreca calore"
+  "Il minerale che non reagisce spreca calore",
+  "ਜੋ ਕੱਚਾ ਲੋਹਾ ਨਹੀਂ ਬਦਲਦਾ, ਉਹ ਗਰਮੀ ਖ਼ਰਾਬ ਕਰਦਾ ਆ"
  ],
  "Unused hydrogen is expensive": [
   "Ungenutzter Wasserstoff ist teuer",
-  "L'idrogeno non usato costa caro"
+  "L'idrogeno non usato costa caro",
+  "ਬਚੀ ਹੋਈ ਹਾਈਡ੍ਰੋਜਨ ਮਹਿੰਗੀ ਪੈਂਦੀ ਆ"
  ],
  "Value": [
   "Wert",
@@ -249,35 +304,43 @@
  ],
  "Water": [
   "Wasser",
-  "Acqua"
+  "Acqua",
+  "ਪਾਣੀ"
  ],
  "What the model leaves out": [
   "Was im Modell fehlt",
-  "Che cosa manca nel modello"
+  "Che cosa manca nel modello",
+  "ਇਸ ਹਿਸਾਬ ’ਚ ਕੀ ਨਹੀਂ ਆ"
  ],
  "Whose work inspired this": [
   "Welche Arbeit mich angeregt hat",
-  "Il lavoro che mi ha ispirato"
+  "Il lavoro che mi ha ispirato",
+  "ਇਹ ਵਿਚਾਰ ਕਿਸ ਦੇ ਕੰਮ ਤੋਂ ਆਇਆ"
  ],
  "You have to heat all the ore, even the part that does not react. So if more of it reacts, each kilogram of iron needs less electricity.": [
   "Das ganze Erz muss erhitzt werden, auch der Teil, der nicht reagiert. Wenn mehr reagiert, braucht jedes Kilogramm Eisen also weniger Strom.",
-  "Bisogna scaldare tutto il minerale, anche la parte che non reagisce. Quindi, se ne reagisce di più, ogni chilogrammo di ferro richiede meno elettricità."
+  "Bisogna scaldare tutto il minerale, anche la parte che non reagisce. Quindi, se ne reagisce di più, ogni chilogrammo di ferro richiede meno elettricità.",
+  "ਸਾਰਾ ਕੱਚਾ ਲੋਹਾ ਗਰਮ ਕਰਨਾ ਪੈਂਦਾ ਆ, ਉਹ ਹਿੱਸਾ ਵੀ ਜੋ ਬਦਲਦਾ ਨਹੀਂ। ਇਸ ਲਈ ਜਿੰਨਾ ਵੱਧ ਬਦਲੇ, ਇੱਕ ਕਿਲੋ ਲੋਹੇ ਲਈ ਓਨੀ ਘੱਟ ਬਿਜਲੀ ਲੱਗਦੀ ਆ।"
  ],
  "kWh per batch": [
   "kWh pro Charge",
-  "kWh per lotto"
+  "kWh per lotto",
+  "ਇੱਕ ਵਾਰ ਲਈ ਯੂਨਿਟ"
  ],
  "kWh per kg of iron": [
   "kWh pro kg Eisen",
-  "kWh per kg di ferro"
+  "kWh per kg di ferro",
+  "ਇੱਕ ਕਿਲੋ ਲੋਹੇ ਲਈ ਯੂਨਿਟ"
  ],
  "kWh/kg H2": [
+  "=",
   "=",
   "="
  ],
  "kg per batch": [
   "kg pro Charge",
-  "kg per lotto"
+  "kg per lotto",
+  "ਇੱਕ ਵਾਰ ’ਚ ਕਿਲੋ"
  ],
  "own assumption": [
   "eigene Annahme",
