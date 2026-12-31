@@ -4,6 +4,10 @@
 
 **Portfolio and contact:** [Energy modelling projects](https://github.com/errajat060/energy-modelling-projects) · [Website](https://errajat060.github.io/energy-modelling-projects/) · [LinkedIn](https://www.linkedin.com/in/rajat-k-914028201/) · [ResearchGate](https://www.researchgate.net/profile/Rajat-Kumar-88) · [ORCID](https://orcid.org/0009-0009-8115-8099)
 
+<a href="https://errajat060.github.io/energy-modelling-projects/#watch-hydrogen-dri-steel-balance"><img src="https://errajat060.github.io/energy-modelling-projects/scenes/hydrogen-dri-steel-balance.svg" width="560" alt="Moving drawing. Iron ore falls from the top. Hydrogen rises from below. Hydrogen takes the oxygen out of the ore. The result is steam instead of CO₂. 1000 kg of ore give 598 kg of iron."></a>
+
+**[Watch how it works in three steps](https://errajat060.github.io/energy-modelling-projects/#watch-hydrogen-dri-steel-balance)** · [Interactive hub with all 14 projects](https://errajat060.github.io/energy-modelling-projects/hub/)
+
 [![Tests](https://github.com/errajat060/hydrogen-dri-steel-balance/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/hydrogen-dri-steel-balance/actions/workflows/tests.yml)
 [![Animated page](https://img.shields.io/badge/open-animated%20page-d9730d)](https://errajat060.github.io/hydrogen-dri-steel-balance/)
 [![Paper: PDF](https://img.shields.io/badge/paper-PDF-b31b1b)](paper/paper.pdf)
