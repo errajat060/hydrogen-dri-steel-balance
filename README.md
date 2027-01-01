@@ -74,13 +74,13 @@ python3 -m unittest discover -s tests -v
 
 ### MATLAB
 
-An independent MATLAB implementation uses the same input names, defaults, equations, and output units. From the project directory on macOS, run:
+An independent MATLAB implementation uses the same input names, defaults, equations, and output units. From the project directory, run:
 
 ```bash
 /Applications/MATLAB_R2026b.app/bin/matlab -singleCompThread -batch "addpath('matlab'); verify_balance; disp(dri_balance(struct('conversion', 0.8, 'hydrogen_utilization', 0.6)))"
 ```
 
-The command requires `python3` on `PATH` and compares all output fields for default and edge cases, as well as checking invalid inputs. It ran on the local macOS MATLAB R2026b installation: five cases matched Python and five invalid inputs were rejected. Within MATLAB, call `dri_balance` with no arguments or a scalar struct of input overrides. MATLAB requires its own installation and license; neither MATLAB nor a numerical solver is a Python dependency. Cross-implementation agreement checks calculations, not real-world validity.
+The command requires `python3` on `PATH` and compares all output fields for default and edge cases, as well as checking invalid inputs. It ran with MATLAB R2026b: five cases matched Python and five invalid inputs were rejected. Within MATLAB, call `dri_balance` with no arguments or a scalar struct of input overrides. MATLAB requires its own installation and license; neither MATLAB nor a numerical solver is a Python dependency. Cross-implementation agreement checks calculations, not real-world validity.
 
 ## Model and boundaries
 
@@ -115,6 +115,9 @@ Project attribution: [Rajat Kumar, ORCID 0009-0009-8115-8099](https://orcid.org/
 
 ### Software acknowledgments
 
+<details>
+<summary>Show the software and versions</summary>
+
 Thank you to the maintainers and developers of the tools used for this project:
 
 | Software | Actual use | Verified version or identification |
@@ -123,9 +126,10 @@ Thank you to the maintainers and developers of the tools used for this project:
 | [MATLAB](https://www.mathworks.com/products/matlab.html) | Implemented and ran an independent analytical calculation and cross-check | Launched from the local MATLAB R2026b installation; full build number not queried |
 | [GitHub Copilot](https://github.com/features/copilot) | Assisted with code, documentation, and verification in this project session | App version not verified |
 | [curl](https://curl.se/) and [pypdf](https://pypdf.readthedocs.io/) | Retrieved and inspected the cited heating-value presentation | curl 8.21.0; pypdf 7.3.1 |
-| [macOS](https://www.apple.com/macos/) | Local execution environment | macOS 27.3 |
 
 Python and MATLAB are implementation languages; the balance is calculated analytically, so **no numerical solver** was used. The attribution to Rajat Kumar identifies the confirmed copyright holder for original code; it does not imply the source author or software maintainers contributed to this project. The project does not redistribute these tools, and their respective licenses apply independently of this project's MIT license.
+
+</details>
 
 ## Limits
 
